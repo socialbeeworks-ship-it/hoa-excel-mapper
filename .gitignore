@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.dmg
+*.spec.bak
+icon.icns
+icon.iconset/
+.DS_Store
